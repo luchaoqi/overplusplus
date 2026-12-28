@@ -95,7 +95,7 @@ python inference/cogvideox_fun/predict_v2v.py \
     --config.experiment.save_foreground=True \
     --config.experiment.save_path="output_temp" \
     --config.data.data_rootdir="examples" \
-    --config.experiment.run_seqs="boy-water,pexles_car_drift" \
+    --config.experiment.run_seqs="boy-water,pexels_car_drift" \
     --config.experiment.skip_if_exists=False \
     --config.data.dilate_width=0 \
     --config.video_model.guidance_scale=6 \
